@@ -1,0 +1,13 @@
+- [ ] Servir via node sur [ce site](https://globalgamejam2023.scriptorium.app/)
+- [ ] Menu principal
+- [ ] Coeur du jeu
+	- [ ] Racines qui avancent toutes seules
+	- [ ] Condition de victoire/défaite
+	- [ ] Events quand elles vont aller sur une tile
+	- [ ] Events quand elles sont sur une tile
+	- [ ] Réactions pré-programmées en fonction de la tile rencontrée/survolée
+- [ ] UI
+	- [ ] Permettre de programmer des comportements en fonction des tiles rencontrées
+- [ ] Map
+	- [ ] Créer une map statique pour tester
+	- [ ] Génération procédurale de map ?
