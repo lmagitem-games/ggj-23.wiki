@@ -1,4 +1,4 @@
-- [ ] Servir via node sur [ce site](https://globalgamejam2023.scriptorium.app/)
+- [x] Servir via node sur [ce site](https://globalgamejam2023.scriptorium.app/)
 - [ ] Menu principal
 - [ ] Coeur du jeu
 	- [ ] Racines qui avancent toutes seules
